@@ -1,0 +1,12 @@
+{
+  "name": "ricoz", "private": true, "version": "0.2.0",
+  "workspaces": ["apps/*", "packages/*"],
+  "scripts": {
+    "db:up": "docker compose up -d mongo redis",
+    "seed": "npm --workspace @ricoz/api run seed",
+    "dev:api": "npm --workspace @ricoz/api run dev",
+    "dev:web": "npm --workspace @ricoz/web run dev",
+    "test": "npm --workspace @ricoz/shared run test && npm --workspace @ricoz/api run test"
+  },
+  "devDependencies": { "typescript": "^5.6.0" }
+}

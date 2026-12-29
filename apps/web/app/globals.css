@@ -1,0 +1,17 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+:root{--c-paper:247 244 235;--c-cream:239 234 220;--c-forest:35 76 58;--c-sage:167 185 154;--c-ink:37 42 37;--c-sand:232 225 212;--c-milk:255 253 247;--c-butter:232 216 156;--c-cocoa:115 81 61}
+.theme-dark{--c-paper:12 19 15;--c-cream:19 29 23;--c-forest:167 185 154;--c-sage:122 148 128;--c-ink:237 234 224;--c-sand:40 52 45;--c-milk:24 35 29}
+body { @apply bg-paper text-ink antialiased; }
+h1,h2,h3 { @apply font-serif tracking-tight; }
+.btn { @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-semibold transition duration-200 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-forest disabled:cursor-not-allowed disabled:opacity-50; }
+.btn-primary { @apply bg-forest text-paper shadow-sm hover:-translate-y-0.5 hover:shadow-md; }
+.btn-ghost { @apply border border-forest/30 text-forest hover:bg-cream; }
+.card { @apply rounded-2xl border border-sand bg-milk shadow-[0_1px_2px_rgba(0,0,0,.04)]; }
+.section { @apply mx-auto max-w-6xl px-5 py-16 md:py-24; }
+.input { @apply w-full rounded-xl border border-sand bg-milk px-4 py-3.5 text-sm outline-none transition placeholder:text-ink/35 focus:border-forest focus:ring-2 focus:ring-forest/15; }
+.err { @apply mt-1 text-xs font-medium text-red-700; }
+.pill { @apply inline-flex items-center gap-1 rounded-full bg-sand px-3 py-1 text-xs font-semibold; }
+.pill-ok { @apply bg-[#dcebd8] text-[#1c4a2a]; } .pill-warn { @apply bg-[#E8D89C] text-[#3a3520]; } .pill-bad { @apply bg-[#f3d9d6] text-[#8a1f17]; }
+.demo-badge { @apply inline-block rounded-full bg-[#E8D89C] px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-[#3a3520]; }
+.band { @apply border-b border-sand bg-cream; }
+.eyebrow { @apply text-[11px] font-semibold uppercase tracking-[.18em] text-ink/55; }
