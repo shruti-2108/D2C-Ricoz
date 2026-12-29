@@ -6,7 +6,8 @@
     "seed": "npm --workspace @ricoz/api run seed",
     "dev:api": "npm --workspace @ricoz/api run dev",
     "dev:web": "npm --workspace @ricoz/web run dev",
-    "test": "npm --workspace @ricoz/shared run test && npm --workspace @ricoz/api run test"
+    "test": "npm --workspace @ricoz/shared run test && npm --workspace @ricoz/api run test",
+    "build:shared": "npm run build --workspace=@ricoz/shared"
   },
   "devDependencies": { "typescript": "^5.6.0" }
 }
